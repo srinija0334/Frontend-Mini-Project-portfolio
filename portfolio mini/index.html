@@ -1,0 +1,523 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srinija | Java Developer Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress -->
+    <div id="progress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Background -->
+    <canvas id="particles"></canvas>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Varikuppala Srinija<span>.</span></a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="hero section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+
+                <div class="col-lg-7 hero-content reveal">
+                    <p class="welcome"><span></span> WELCOME TO MY DIGITAL WORLD</p>
+
+                    <h1>Hi, I'm <span class="gradient-text">Srinija</span></h1>
+
+                    <h2>I'm a <span id="typing"></span></h2>
+
+                    <p class="hero-description">
+                        Computer Science Graduate passionate about building
+                        applications, exploring technologies and solving
+                        real-world problems through programming.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn-primary-custom magnetic">
+                            Explore My Work <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn-outline-custom magnetic">
+                            Let's Connect
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/srinija0334" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                         <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/varikuppala-srinija-8117032a5/" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+                        <a href="mailto:srinijavarikuppala@gmail.com" class="email-link">
+    <i class="fas fa-envelope"></i>
+    <span>srinijavarikuppala@gmail.com</span>
+</a>
+                    </div>
+                </div>
+                
+
+                <div class="col-lg-5 text-center reveal">
+                    <div class="profile-wrapper">
+                        <div class="profile-circle">
+                            <img src="srinija.jpeg" alt="Srinija Profile Photo"
+     class="profile-photo">
+                        </div>
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="floating-tag tag-one">Java Developer</div>
+                        <div class="floating-tag tag-two">CSE Graduate</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-heading reveal">
+                <p>GET TO KNOW ME</p>
+                <h2>About <span class="gradient-text">Me</span></h2>
+            </div>
+
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal">
+                    <div class="about-card glass-card">
+                        <h3>My Journey</h3>
+                        <p>
+                            I am Varikuppala Srinija, a Computer Science
+                            graduate from Malla Reddy University, Hyderabad,
+                            with a CGPA of 9.04.
+                        </p>
+                        <p>
+                            I have basic knowledge of Core Java, SQL, HTML
+                            and CSS. Currently, I am undergoing Java Full
+                            Stack training at Codegnan IT Solutions.
+                        </p>
+                        <p>
+                            I enjoy learning new technologies, improving
+                            my programming skills and developing practical
+                            applications.
+                        </p>
+                        <a href="#contact" class="text-link">Know More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 reveal">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="info-card glass-card">
+                                <i class="fas fa-graduation-cap"></i>
+                                <h4>B.Tech CSE</h4>
+                                <p>2022–2026</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="info-card glass-card">
+                                <i class="fas fa-star"></i>
+                                <h4>9.04</h4>
+                                <p>CGPA</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="info-card glass-card">
+                                <i class="fas fa-code"></i>
+                                <h4>Java</h4>
+                                <p>Development</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="info-card glass-card">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <h4>Hyderabad</h4>
+                                <p>Telangana, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-heading reveal">
+                <p>MY ACADEMIC BACKGROUND</p>
+                <h2>My <span class="gradient-text">Education</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="year">2022 – 2026</span>
+                        <h3>Bachelor of Technology</h3>
+                        <h5>Computer Science and Engineering</h5>
+                        <p>Malla Reddy University, Hyderabad</p>
+                        <span class="score">CGPA: 9.04</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="year">Intermediate</span>
+                        <h3>Intermediate Education</h3>
+                        <p>Gnana Deepika Junior College</p>
+                        <span class="score">937 Marks</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="year">SSC</span>
+                        <h3>Secondary School Education</h3>
+                        <p>AnnaPurna Model School</p>
+                        <span class="score">9.8 CGPA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-heading reveal mt-5">
+                <p>PROFESSIONAL LEARNING</p>
+                <h2>My <span class="gradient-text">Training</span></h2>
+            </div>
+
+            <div class="glass-card training-card reveal">
+                <i class="fas fa-laptop-code"></i>
+                <div>
+                    <h3>Java Full Stack Trainee</h3>
+                    <h5>Codegnan IT Solutions, Hyderabad</h5>
+                    <p>August 2026 – Present</p>
+                    <p>Learning Java development, programming concepts and full-stack technologies through training and practice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-heading reveal">
+                <p>WHAT I WORK WITH</p>
+                <h2>Technical <span class="gradient-text">Skills</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="skill-card glass-card">
+                        <i class="fab fa-java skill-icon"></i>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>Core Java</span>
+                            <span>OOP Concepts</span>
+                            <span>Basic DSA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="skill-card glass-card">
+                        <i class="fas fa-database skill-icon"></i>
+                        <h3>Database</h3>
+                        <div class="skill-tags">
+                            <span>SQL</span>
+                            <span>MySQL</span>
+                            <span>DBMS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="skill-card glass-card">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Bootstrap</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="skill-card glass-card">
+                        <i class="fas fa-tools skill-icon"></i>
+                        <h3>Developer Tools</h3>
+                        <div class="skill-tags">
+                            <span>Eclipse</span>
+                            <span>VS Code</span>
+                            <span>GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-heading reveal">
+                <p>MY RECENT WORK</p>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 reveal">
+                    <div class="project-card glass-card">
+                        <div class="project-visual">
+                            <i class="fas fa-boxes-stacked"></i>
+                            <span>01</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Small Shop Inventory System</h3>
+                            <p>Java-based inventory application for managing products, stock movements, staff and low-stock alerts.</p>
+                            <div class="skill-tags">
+                                <span>Java</span><span>OOP</span>
+                                <span>Collections</span><span>File Handling</span>
+                            </div>
+                            <a href="https://github.com/srinija0334" target="_blank" class="project-link">
+                                GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="project-card glass-card">
+                        <div class="project-visual">
+                            <i class="fas fa-users"></i>
+                            <span>02</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Customer Management Application</h3>
+                            <p>A Java application for managing customer records with CRUD operations and collection-based data management.</p>
+                            <div class="skill-tags">
+                                <span>Java</span><span>HashSet</span><span>OOP</span>
+                            </div>
+                            <a href="https://github.com/srinija0334/CustomerManagementApplication" target="_blank" class="project-link">
+                                GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="project-card glass-card">
+                        <div class="project-visual">
+                            <i class="fas fa-store"></i>
+                            <span>03</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Mukti – Affiliate Marketing</h3>
+                            <p>A multi-vendor affiliate platform designed for product discovery and affiliate commission management.</p>
+                            <div class="skill-tags">
+                                <span>React</span><span>Next.js</span>
+                                <span>FastAPI</span><span>Supabase</span>
+                            </div>
+                            <a href="https://github.com/srinija0334" target="_blank" class="project-link">
+                                GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="project-card glass-card">
+                        <div class="project-visual">
+                            <i class="fas fa-globe"></i>
+                            <span>04</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>MRUH Community</h3>
+                            <p>A community-oriented web application developed as a collaborative project.</p>
+                            <div class="skill-tags">
+                                <span>MongoDB</span><span>Express</span>
+                                <span>React</span><span>Node.js</span>
+                            </div>
+                            <a href="https://github.com/srinija0334" target="_blank" class="project-link">
+                                GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="section">
+        <div class="container">
+            <div class="section-heading reveal">
+                <p>MY ACHIEVEMENTS</p>
+                <h2>Certificates & <span class="gradient-text">Awards</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 reveal">
+                    <div class="certificate-card glass-card">
+                        <i class="fas fa-award"></i>
+                        <h3>Integrated Java Full Stack Development</h3>
+                        <p>With DSA & Generative AI – NASSCOM</p>
+                        <span class="certificate-label">Achievement</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="certificate-card glass-card">
+                        <i class="fab fa-python"></i>
+                        <h3>Introduction to Python</h3>
+                        <p>Coursera</p>
+                        <span class="certificate-label">Certification</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="achievement glass-card reveal">
+                <i class="fas fa-trophy"></i>
+                <div>
+                    <h3>NASSCOM Assessment Achievement</h3>
+                    <p>Received a ₹5,000 reward for the assessment achievement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-heading reveal">
+                <p>LET'S CONNECT</p>
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-5 reveal">
+                    <div class="contact-info glass-card">
+                        <h3>Let's Start a Conversation</h3>
+                        <p>I'm looking forward to connecting, learning and exploring new opportunities.</p>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>Add your email address</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h5>GitHub</h5>
+                                <a href="https://github.com/srinija0334" target="_blank">srinija0334</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h5>Location</h5>
+                                <p>Hyderabad, Telangana, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 reveal">
+                    <form class="contact-form glass-card" id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="col-12">
+                                <input type="text" placeholder="Subject" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn-primary-custom magnetic">
+                                    Send Message <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p id="formMessage"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <a href="#home" class="footer-logo">S<span>.</span></a>
+            <p>Designed & Developed by <span class="gradient-text">Srinija</span></p>
+            <p class="copyright">© 2026 Srinija. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
