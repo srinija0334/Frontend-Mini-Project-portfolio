@@ -1,4 +1,3 @@
-
 // ======================================
 // 1. CUSTOM MOVING CURSOR
 // ======================================
@@ -11,7 +10,7 @@ let mouseY = 0;
 let ringX = 0;
 let ringY = 0;
 
-if (window.matchMedia("(pointer: fine)").matches) {
+if (window.matchMedia("(pointer: fine)").matches && dot && ring) {
 
     document.addEventListener("mousemove", (e) => {
         mouseX = e.clientX;
